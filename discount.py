@@ -1,2 +1,2 @@
-discount = 60
+discount = 90
 print("Discount:", discount)
