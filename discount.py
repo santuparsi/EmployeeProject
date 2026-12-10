@@ -1,2 +1,2 @@
-discount = 1000000
+discount = 200
 print("Discount:", discount)
