@@ -1,0 +1,1 @@
+print('Here we define model for db table')
